@@ -1,0 +1,2 @@
+id,subject,organizer_name,organizer_address,location,start_date,end_date,is_all_day,is_online,attendees
+oe-1,Truck inspection,David Miller,david.miller@voissync.ai,Salina,2025-04-10T09:00:00Z,2025-04-10T09:30:00Z,false,false,

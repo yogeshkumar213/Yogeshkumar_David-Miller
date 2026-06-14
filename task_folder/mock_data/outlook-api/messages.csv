@@ -1,0 +1,5 @@
+id,subject,from_name,from_address,to_name,to_address,body_preview,content_type,is_read,importance,received_date
+om-1,Your receipt from AutoZone,AutoZone,receipts@autozone.com,David Miller,david.miller@voissync.ai,Thanks for your purchase of wiper blades.,text,true,normal,2025-06-14T18:22:00Z
+om-2,"Newsletter, truck care tips",Silverado Owners,news@silveradoclub.com,David Miller,david.miller@voissync.ai,Five fall maintenance jobs you can do yourself.,html,false,low,2025-09-02T08:00:00Z
+om-3,Your Xbox Game Pass renews soon,Xbox,no-reply@xbox.com,David Miller,david.miller@voissync.ai,Your subscription renews next month.,html,true,normal,2025-08-19T10:00:00Z
+om-4,Kansas fishing license reminder,KDWP,no-reply@ksoutdoors.com,David Miller,david.miller@voissync.ai,Your annual fishing license expires soon.,text,false,normal,2025-02-27T12:00:00Z

@@ -1,0 +1,3 @@
+account_id,name,official_name,mask,type,subtype,available,current,limit,iso_currency_code
+acc_chk_001,Checking,Sunflower Free Checking,4412,depository,checking,812.40,812.40,,USD
+acc_sav_002,Savings,Sunflower Savings,8830,depository,savings,2100.00,2100.00,,USD

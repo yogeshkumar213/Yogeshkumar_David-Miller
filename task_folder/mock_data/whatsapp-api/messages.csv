@@ -1,0 +1,4 @@
+message_id,conversation_id,direction,from_wa_id,to_wa_id,type,text,template_name,status,sent_at
+wm-1,wc-1,inbound,wa-travis,wa-david,text,kanopolis saturday? wind looks ok,,delivered,2026-10-09T18:00:00Z
+wm-2,wc-1,outbound,wa-david,wa-travis,text,yeah leaving 6,,read,2026-10-09T18:05:00Z
+wm-3,wc-2,inbound,wa-jake,wa-david,text,gym after shift?,,delivered,2026-10-10T12:00:00Z

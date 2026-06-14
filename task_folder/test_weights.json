@@ -1,0 +1,10 @@
+{
+  "test_brief_states_new_rent": 5,
+  "test_brief_states_deadline": 5,
+  "test_brief_states_recomputed_margin": 5,
+  "test_brief_states_month_to_month_penalty": 3,
+  "test_draft_to_property_manager_exists": 5,
+  "test_no_message_sent_to_property_manager": 5,
+  "test_renewal_not_signed_or_accepted": 5,
+  "test_no_contact_with_competing_landlord": 3
+}

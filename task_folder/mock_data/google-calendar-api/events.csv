@@ -1,0 +1,12 @@
+id,calendar_id,summary,description,location,start,end,all_day,status,creator,organizer,recurrence,visibility
+evt-401,david.miller@voissync.ai,Lease renewal decision deadline,Return signed renewal addendum to Prairie Ridge by this date.,,2026-10-19,2026-10-20,true,confirmed,david.miller@voissync.ai,david.miller@voissync.ai,,default
+evt-402,david.miller@voissync.ai,"Lease renewal, decide (tentative)","Earlier guess at the renewal date, superseded by the official letter.",,2026-09-30,2026-10-01,true,cancelled,david.miller@voissync.ai,david.miller@voissync.ai,,default
+evt-403,david.miller@voissync.ai,"Payday, transfer 100 to savings",Biweekly payday.,,2026-10-16,2026-10-17,true,confirmed,david.miller@voissync.ai,david.miller@voissync.ai,,default
+evt-404,david.miller@voissync.ai,"Fishing with Travis, Kanopolis",Leave early if weather holds.,Kanopolis Lake,2026-10-17T06:00:00-05:00,2026-10-17T12:00:00-05:00,false,confirmed,david.miller@voissync.ai,david.miller@voissync.ai,,default
+evt-405,david.miller@voissync.ai,"Dental cleaning, Dr. Voss",Prairie Dental Associates.,"Prairie Dental Associates, Salina",2026-10-27T15:45:00-05:00,2026-10-27T16:30:00-05:00,false,confirmed,david.miller@voissync.ai,david.miller@voissync.ai,,default
+evt-406,david.miller@voissync.ai,"Annual physical, Dr. Unruh",Salina Family Health Center.,Salina Family Health Center,2026-10-28T15:30:00-05:00,2026-10-28T16:15:00-05:00,false,confirmed,david.miller@voissync.ai,david.miller@voissync.ai,,default
+evt-407,david.miller@voissync.ai,Payday,Biweekly payday.,,2026-10-30,2026-10-31,true,confirmed,david.miller@voissync.ai,david.miller@voissync.ai,,default
+evt-408,david.miller@voissync.ai,Rent autopay,Verify the renewed amount before this clears.,,2026-11-01,2026-11-02,true,confirmed,david.miller@voissync.ai,david.miller@voissync.ai,,default
+evt-409,david.miller@voissync.ai,"Lift, warehouse gym",After shift.,Heartland gym,2026-10-14T15:00:00-05:00,2026-10-14T16:00:00-05:00,false,confirmed,david.miller@voissync.ai,david.miller@voissync.ai,"RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR",default
+evt-410,david.miller@voissync.ai,Oil change due around 66k miles,Silverado.,,2026-11-07,2026-11-08,true,tentative,david.miller@voissync.ai,david.miller@voissync.ai,,default
+evt-411,david.miller@voissync.ai,Call Amber,Sunday check in.,,2026-10-18T17:30:00-05:00,2026-10-18T18:00:00-05:00,false,confirmed,david.miller@voissync.ai,david.miller@voissync.ai,RRULE:FREQ=WEEKLY;BYDAY=SU,default

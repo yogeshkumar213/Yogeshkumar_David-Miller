@@ -1,0 +1,31 @@
+{
+  "item": {
+    "item_id": "item_david_77a",
+    "institution_id": "ins_sunflower",
+    "webhook": "",
+    "available_products": [
+      "balance"
+    ],
+    "billed_products": [
+      "transactions"
+    ],
+    "consent_expiration_time": null,
+    "update_type": "background"
+  },
+  "institution": {
+    "institution_id": "ins_sunflower",
+    "name": "Sunflower Savings Bank",
+    "products": [
+      "transactions",
+      "balance"
+    ],
+    "country_codes": [
+      "US"
+    ],
+    "url": "https://www.sunflowersavings.example.com",
+    "primary_color": "#caa21a",
+    "routing_numbers": [
+      "101100029"
+    ]
+  }
+}

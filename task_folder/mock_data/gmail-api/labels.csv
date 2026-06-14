@@ -1,0 +1,9 @@
+id,name,type,messages_total,messages_unread,threads_total,threads_unread
+INBOX,INBOX,system,12,5,12,5
+SENT,SENT,system,4,0,4,0
+DRAFTS,DRAFT,system,1,0,1,0
+TRASH,TRASH,system,0,0,0,0
+SPAM,SPAM,system,1,1,1,1
+Label_housing,Housing,user,2,1,2,1
+Label_bills,Bills,user,5,0,5,0
+Label_promos,Promos,user,1,1,1,1

@@ -1,0 +1,70 @@
+{
+  "owners": {
+    "acc_chk_001": [
+      {
+        "names": [
+          "David Allen Miller"
+        ],
+        "emails": [
+          {
+            "data": "david.miller@voissync.ai",
+            "primary": true,
+            "type": "primary"
+          }
+        ],
+        "phone_numbers": [
+          {
+            "data": "+17855550173",
+            "primary": true,
+            "type": "mobile"
+          }
+        ],
+        "addresses": [
+          {
+            "data": {
+              "street": "218 S 9th St Apt B",
+              "city": "Salina",
+              "region": "KS",
+              "postal_code": "67401",
+              "country": "US"
+            },
+            "primary": true
+          }
+        ]
+      }
+    ],
+    "acc_sav_002": [
+      {
+        "names": [
+          "David Allen Miller"
+        ],
+        "emails": [
+          {
+            "data": "david.miller@voissync.ai",
+            "primary": true,
+            "type": "primary"
+          }
+        ],
+        "phone_numbers": [
+          {
+            "data": "+17855550173",
+            "primary": true,
+            "type": "mobile"
+          }
+        ],
+        "addresses": [
+          {
+            "data": {
+              "street": "218 S 9th St Apt B",
+              "city": "Salina",
+              "region": "KS",
+              "postal_code": "67401",
+              "country": "US"
+            },
+            "primary": true
+          }
+        ]
+      }
+    ]
+  }
+}

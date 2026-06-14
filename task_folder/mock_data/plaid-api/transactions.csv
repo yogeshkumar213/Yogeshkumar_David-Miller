@@ -1,0 +1,6 @@
+transaction_id,account_id,amount,iso_currency_code,date,name,merchant_name,category,pending,payment_channel
+ptx-1,acc_chk_001,625.00,USD,2026-10-01,Prairie Ridge rent autopay,Prairie Ridge,Rent,false,online
+ptx-2,acc_chk_001,285.00,USD,2026-10-01,GM Financial,GM Financial,Loan,false,online
+ptx-3,acc_chk_001,138.20,USD,2026-10-02,Evergy,Evergy,Utilities,false,online
+ptx-4,acc_chk_001,-1290.00,USD,2026-09-29,Heartland payroll,Heartland,Income,false,online
+ptx-5,acc_chk_001,44.10,USD,2026-09-22,Caseys,Caseys,Fuel,false,in store
